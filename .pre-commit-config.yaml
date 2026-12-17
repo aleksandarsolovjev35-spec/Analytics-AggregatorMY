@@ -1,0 +1,34 @@
+# Установка: pip install pre-commit && pre-commit install
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.6.9
+    hooks:
+      - id: ruff
+        args: [--fix]
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+      - id: check-merge-conflict      # блокирует коммит с маркерами конфликта
+
+  - repo: local
+    hooks:
+      - id: compileall
+        name: python -m compileall
+        entry: python -m compileall -q project main.py
+        language: system
+        pass_filenames: false
+
+      - id: vulture
+        name: vulture (мёртвый код)
+        entry: vulture project --min-confidence 80
+        language: system
+        pass_filenames: false
+
+      - id: pytest
+        name: pytest (контракты чтения и ядро)
+        entry: python -m pytest tests -q
+        language: system
+        pass_filenames: false

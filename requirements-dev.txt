@@ -1,0 +1,12 @@
+# Зависимости для разработки и CI (не нужны в эксплуатации)
+-r requirements.txt
+
+pytest~=8.3
+pytest-cov~=6.0
+mypy~=1.11
+ruff~=0.6
+vulture~=2.13
+pip-audit~=2.7
+
+# Инструмент для перегенерации лок-файлов (см. tools/check_locks.py):
+#   pip install uv

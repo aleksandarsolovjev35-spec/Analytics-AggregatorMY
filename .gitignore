@@ -1,0 +1,30 @@
+json_protocols/
+__pycache__/
+
+*.pyc
+
+# Логи приложения (PLAN §4.3)
+logs/
+*.log
+
+# Настройки интерфейса (`project/configuration/state.json`) остаются в
+# репозитории и используются в исходном виде — решение владельца от 2026-10-07.
+
+# Выходные отчёты и временные файлы
+*.xlsx
+*.pdf
+# ...кроме шаблона отчёта, если он будет добавлен в репозиторий (см. PLAN §2.2)
+!project/assets/*.xlsx
+
+# Окружение и сборка
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/

@@ -1,0 +1,4 @@
+flet~=0.25.0
+openpyxl~=3.1.5
+jsonschema~=4.23
+pywin32>=306; sys_platform == "win32"

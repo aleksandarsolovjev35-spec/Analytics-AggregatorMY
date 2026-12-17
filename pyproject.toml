@@ -1,0 +1,57 @@
+[project]
+name = "analytics-system"
+version = "0.1.0"
+description = "Система анализа результатов инспекции изделий"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.coverage.run]
+source = ["project"]
+omit = [
+    "project/application/**",
+    "project/alghorithms/excel_processing.py",
+    "project/__main__.py",
+]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 75
+exclude_also = [
+    "if TYPE_CHECKING:",
+    "raise NotImplementedError",
+    "pragma: no cover",
+    "@overload",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = [".idea", "build", "dist"]
+
+[tool.ruff.lint]
+select = ["E9", "F"]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+"project/application/addition/error_message.py" = ["F405"]
+"tests/*" = ["F401"]
+
+[tool.vulture]
+paths = ["project"]
+min_confidence = 80
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["project/core", "project/services", "project/configuration/debounce.py"]
+explicit_package_bases = true
+follow_imports = "silent"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["jsonschema.*"]
+ignore_missing_imports = true
