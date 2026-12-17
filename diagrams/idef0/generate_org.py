@@ -25,7 +25,7 @@ def block(x, y, w, h, title, description=None, highlight=False):
         text(x+w/2, y+h/2+8-(len(title)-1)*14, title, 22, step=28)
 
 
-# Solid lines show the provisional hierarchy; dashed lines indicate functional interactions.
+# Solid lines show the confirmed department hierarchy; dashed lines indicate functional interactions.
 parts.append('<path d="M750 130 V185 M290 185 H1210 M290 185 V240 M750 185 V240 M1210 185 V240 M1210 360 V425" stroke="#555" stroke-width="2" fill="none"/>')
 parts.append('<path d="M1210 545 V610" stroke="#555" stroke-width="2" stroke-dasharray="9 6" fill="none"/>')
 parts.append('<path d="M1040 490 H750 V360" stroke="#555" stroke-width="2" stroke-dasharray="9 6" fill="none" marker-end="url(#arrow)"/>')
