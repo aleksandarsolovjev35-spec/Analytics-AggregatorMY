@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 820" role="img" aria-label="Организационная структура предприятия" font-family="Arial, DejaVu Sans, sans-serif">
+<rect width="1500" height="820" fill="white"/>
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 z" fill="#555"/></marker></defs>
+
+<path d="M750 130 V185 M290 185 H1210 M290 185 V240 M750 185 V240 M1210 185 V240 M1210 360 V425" stroke="#555" stroke-width="2" fill="none"/>
+<path d="M1210 545 V610" stroke="#555" stroke-width="2" stroke-dasharray="9 6" fill="none"/>
+<path d="M1040 490 H750 V360" stroke="#555" stroke-width="2" stroke-dasharray="9 6" fill="none" marker-end="url(#arrow)"/>
+<text x="895" y="478" text-anchor="middle" font-size="14" fill="#555f6b"><tspan x="895" dy="0">Обращение при неисправностях</tspan></text>
+<rect x="580" y="40" width="340" height="90" fill="#fff" stroke="#666" stroke-width="2"/>
+<text x="750.0" y="93.0" text-anchor="middle" font-size="22" fill="#20252b"><tspan x="750.0" dy="0">Директор завода</tspan></text>
+<rect x="120" y="240" width="340" height="120" fill="#fff" stroke="#666" stroke-width="2"/>
+<text x="290.0" y="276" text-anchor="middle" font-size="20" fill="#20252b"><tspan x="290.0" dy="0">Отдел технического</tspan><tspan x="290.0" dy="25">контроля (ОТК)</tspan></text>
+<text x="290.0" y="324" text-anchor="middle" font-size="15" fill="#555f6b"><tspan x="290.0" dy="0">Независимый выборочный</tspan><tspan x="290.0" dy="20">контроль качества</tspan></text>
+<rect x="580" y="240" width="340" height="120" fill="#fff" stroke="#666" stroke-width="2"/>
+<text x="750.0" y="276" text-anchor="middle" font-size="20" fill="#20252b"><tspan x="750.0" dy="0">Отдел технической</tspan><tspan x="750.0" dy="25">поддержки</tspan></text>
+<text x="750.0" y="324" text-anchor="middle" font-size="15" fill="#555f6b"><tspan x="750.0" dy="0">Неисправности ПО</tspan><tspan x="750.0" dy="20">и оборудования</tspan></text>
+<rect x="1040" y="240" width="340" height="120" fill="#fff" stroke="#666" stroke-width="2"/>
+<text x="1210.0" y="308.0" text-anchor="middle" font-size="22" fill="#20252b"><tspan x="1210.0" dy="0">Производственный цех</tspan></text>
+<rect x="1040" y="425" width="340" height="120" fill="#e3edfc" stroke="#81a5d6" stroke-width="2"/>
+<text x="1210.0" y="461" text-anchor="middle" font-size="20" fill="#20252b"><tspan x="1210.0" dy="0">Технолог цеха</tspan></text>
+<text x="1210.0" y="529" text-anchor="middle" font-size="15" fill="#555f6b"><tspan x="1210.0" dy="0">Контролирует работу конвейеров</tspan></text>
+<rect x="1040" y="610" width="340" height="120" fill="#e3edfc" stroke="#81a5d6" stroke-width="2"/>
+<text x="1210.0" y="646" text-anchor="middle" font-size="20" fill="#20252b"><tspan x="1210.0" dy="0">Операторы конвейеров</tspan></text>
+<text x="1210.0" y="714" text-anchor="middle" font-size="15" fill="#555f6b"><tspan x="1210.0" dy="0">Подают детали на конвейеры</tspan></text>
+<path d="M420 773 H465" stroke="#555" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="480" y="779" font-size="16" fill="#555f6b">Функциональная связь, не обязательно административное подчинение</text>
+<text x="1480" y="808" text-anchor="end" font-size="15" fill="#555f6b">Автор: Соловьёв А.С.</text>
+</svg>

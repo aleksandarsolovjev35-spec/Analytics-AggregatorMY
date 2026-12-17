@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" font-family="Arial, DejaVu Sans, sans-serif" role="img" aria-label="IDEF0 A0, КАК ЕСТЬ">
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 z"/></marker><pattern id="shadow" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4L4 0" stroke="#777" stroke-width="0.6"/></pattern></defs>
+<rect x="1" y="1" width="1598" height="1098" fill="#fcfaf7" stroke="#000" stroke-width="2"/>
+<path d="M0 130 H1600 M0 1008 H1600 M140 0 V130 M800 0 V130 M1100 0 V130 M1365 0 V130 M300 1008 V1100 M1180 1008 V1100" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M800 32 H1365 M800 64 H1365 M800 96 H1365 M830 0 V130" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="8" y="23" text-anchor="start" font-size="16" ><tspan x="8" dy="0">USED AT:</tspan></text>
+<text x="148" y="23" text-anchor="start" font-size="16" ><tspan x="148" dy="0">AUTHOR:  Соловьёв А.С.</tspan></text>
+<text x="148" y="52" text-anchor="start" font-size="16" ><tspan x="148" dy="0">PROJECT:  Analytics Aggregator</tspan></text>
+<text x="148" y="116" text-anchor="start" font-size="16" ><tspan x="148" dy="0">NOTES:  1  2  3  4  5  6  7  8  9  10</tspan></text>
+<text x="838" y="23" text-anchor="start" font-size="16" ><tspan x="838" dy="0">WORKING</tspan></text>
+<text x="838" y="55" text-anchor="start" font-size="16" ><tspan x="838" dy="0">DRAFT</tspan></text>
+<text x="838" y="87" text-anchor="start" font-size="16" ><tspan x="838" dy="0">RECOMMENDED</tspan></text>
+<text x="838" y="119" text-anchor="start" font-size="16" ><tspan x="838" dy="0">PUBLICATION</tspan></text>
+<text x="1108" y="23" text-anchor="start" font-size="16" ><tspan x="1108" dy="0">READER</tspan></text>
+<text x="1270" y="23" text-anchor="start" font-size="16" ><tspan x="1270" dy="0">DATE</tspan></text>
+<text x="1373" y="23" text-anchor="start" font-size="16" ><tspan x="1373" dy="0">CONTEXT:</tspan></text>
+<text x="1480" y="84" text-anchor="middle" font-size="24" ><tspan x="1480" dy="0">A-0</tspan></text>
+<text x="8" y="1031" text-anchor="start" font-size="16" ><tspan x="8" dy="0">NODE:</tspan></text>
+<text x="150" y="1079" text-anchor="middle" font-size="25" ><tspan x="150" dy="0">A0</tspan></text>
+<text x="308" y="1031" text-anchor="start" font-size="16" ><tspan x="308" dy="0">TITLE:</tspan></text>
+<text x="740" y="1047" text-anchor="middle" font-size="25" ><tspan x="740" dy="0">Контроль и учёт результатов инспекции</tspan></text>
+<text x="740" y="1080" text-anchor="middle" font-size="20" ><tspan x="740" dy="0">КАК ЕСТЬ</tspan></text>
+<text x="1188" y="1031" text-anchor="start" font-size="16" ><tspan x="1188" dy="0">NUMBER:</tspan></text>
+<path d="M191 157 H1251" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="240" y="151" text-anchor="start" font-size="14" ><tspan x="240" dy="0">Правила контроля качества</tspan></text>
+<path d="M456 157 V335" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M721 157 V440" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M237 195 H1297" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="240" y="189" text-anchor="start" font-size="14" ><tspan x="240" dy="0">Порядок учёта</tspan></text>
+<path d="M1297 195 V650" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M175 884 H1355" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1370" y="889" text-anchor="start" font-size="14" ><tspan x="1370" dy="0">Оператор</tspan></text>
+<path d="M175 884 V330" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M970 884 V645" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M1235 884 V750" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M220 925 H1355" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1370" y="930" text-anchor="start" font-size="14" ><tspan x="1370" dy="0">Конвейер и его ПО</tspan></text>
+<path d="M485 925 V435" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M750 925 V540" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M270 966 H1355" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1370" y="971" text-anchor="start" font-size="14" ><tspan x="1370" dy="0">Бумажный журнал</tspan></text>
+<path d="M1330 966 V750" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M15 280 H125" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="15" y="225" text-anchor="start" font-size="14" ><tspan x="15" dy="0">Коробка</tspan><tspan x="15" dy="18">корпусов</tspan></text>
+<path d="M325 280 H356 V385 H390" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="361" y="300" text-anchor="start" font-size="13" ><tspan x="361" dy="0">Корпуса</tspan></text>
+<path d="M590 385 H621 V490 H655" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="626" y="405" text-anchor="start" font-size="13" ><tspan x="626" dy="0">Вердикт</tspan><tspan x="626" dy="17">и дефекты</tspan></text>
+<path d="M855 490 H886 V595 H920" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="891" y="510" text-anchor="start" font-size="13" ><tspan x="891" dy="0">Итоги и</tspan><tspan x="891" dy="17">виды дефектов</tspan></text>
+<path d="M1120 595 H1151 V700 H1185" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1156" y="615" text-anchor="start" font-size="13" ><tspan x="1156" dy="0">Общее</tspan><tspan x="1156" dy="17">количество</tspan></text>
+<path d="M855 465 H1545" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1360" y="420" text-anchor="start" font-size="14" ><tspan x="1360" dy="0">Годные, брак и</tspan><tspan x="1360" dy="18">на зачистку</tspan></text>
+<path d="M1385 700 H1545" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1395" y="678" text-anchor="start" font-size="14" ><tspan x="1395" dy="0">Запись в журнале</tspan></text>
+<rect x="137" y="242" width="200" height="100" fill="url(#shadow)" stroke="none"/>
+<rect x="125" y="230" width="200" height="100" fill="#fcfaf7" stroke="#000" stroke-width="2.3"/>
+<text x="225.0" y="274.0" text-anchor="middle" font-size="16" ><tspan x="225.0" dy="0">Подать корпуса</tspan><tspan x="225.0" dy="24">на конвейер</tspan></text>
+<text x="315" y="322" text-anchor="end" font-size="16" ><tspan x="315" dy="0">1</tspan></text>
+<rect x="402" y="347" width="200" height="100" fill="url(#shadow)" stroke="none"/>
+<rect x="390" y="335" width="200" height="100" fill="#fcfaf7" stroke="#000" stroke-width="2.3"/>
+<text x="490.0" y="367.0" text-anchor="middle" font-size="16" ><tspan x="490.0" dy="0">Проверить корпуса</tspan><tspan x="490.0" dy="24">машинным зрением</tspan><tspan x="490.0" dy="24">и найти дефекты</tspan></text>
+<text x="580" y="427" text-anchor="end" font-size="16" ><tspan x="580" dy="0">2</tspan></text>
+<rect x="667" y="452" width="200" height="100" fill="url(#shadow)" stroke="none"/>
+<rect x="655" y="440" width="200" height="100" fill="#fcfaf7" stroke="#000" stroke-width="2.3"/>
+<text x="755.0" y="484.0" text-anchor="middle" font-size="16" ><tspan x="755.0" dy="0">Распределить</tspan><tspan x="755.0" dy="24">корпуса</tspan></text>
+<text x="845" y="532" text-anchor="end" font-size="16" ><tspan x="845" dy="0">3</tspan></text>
+<rect x="932" y="557" width="200" height="100" fill="url(#shadow)" stroke="none"/>
+<rect x="920" y="545" width="200" height="100" fill="#fcfaf7" stroke="#000" stroke-width="2.3"/>
+<text x="1020.0" y="589.0" text-anchor="middle" font-size="16" ><tspan x="1020.0" dy="0">Отобразить итоги</tspan><tspan x="1020.0" dy="24">и виды дефектов</tspan></text>
+<text x="1110" y="637" text-anchor="end" font-size="16" ><tspan x="1110" dy="0">4</tspan></text>
+<rect x="1197" y="662" width="200" height="100" fill="url(#shadow)" stroke="none"/>
+<rect x="1185" y="650" width="200" height="100" fill="#fcfaf7" stroke="#000" stroke-width="2.3"/>
+<text x="1285.0" y="694.0" text-anchor="middle" font-size="16" ><tspan x="1285.0" dy="0">Записать количество</tspan><tspan x="1285.0" dy="24">в журнал</tspan></text>
+<text x="1375" y="742" text-anchor="end" font-size="16" ><tspan x="1375" dy="0">5</tspan></text>
+</svg>
