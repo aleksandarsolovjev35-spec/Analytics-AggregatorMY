@@ -30,7 +30,7 @@ def frame(node, state, context):
          path('M0 130 H1600 M0 1008 H1600 M140 0 V130 M800 0 V130 M1100 0 V130 M1365 0 V130 M300 1008 V1100 M1180 1008 V1100'),
          path('M800 32 H1365 M800 64 H1365 M800 96 H1365 M830 0 V130'),
          text(8, 23, 'USED AT:', 16), text(148, 23, 'AUTHOR:  Соловьёв А.С.', 16),
-         text(148, 52, 'PROJECT:  Analytics Aggregator', 16), text(148, 116, 'NOTES:  1  2  3  4  5  6  7  8  9  10', 16),
+         text(148, 52, 'PROJECT:  ИС «САРИИ»', 16), text(148, 116, 'NOTES:  1  2  3  4  5  6  7  8  9  10', 16),
          text(838, 23, 'WORKING', 16), text(838, 55, 'DRAFT', 16), text(838, 87, 'RECOMMENDED', 16), text(838, 119, 'PUBLICATION', 16),
          text(1108, 23, 'READER', 16), text(1270, 23, 'DATE', 16), text(1373, 23, 'CONTEXT:', 16),
          text(1480, 84, context, 24, 'middle'), text(8, 1031, 'NODE:', 16), text(150, 1079, node, 25, 'middle'),
@@ -57,7 +57,7 @@ def context(state, proposed):
           path('M900 155 V380', True), text(910, 220, control_label, 18)]
     if proposed:
         outs = [(['Годные, бракованные', 'и требующие зачистки корпуса'], 430), (['Сводная статистика', 'и графики'], 505), (['Отчёт Excel / PDF'], 585)]
-        mechs = [(['Оператор и', 'технолог'], 650), (['Конвейер', 'и его ПО'], 800), (['ИС «Analytics', 'Aggregator»', 'на ПК'], 950)]
+        mechs = [(['Оператор и', 'технолог'], 650), (['Конвейер', 'и его ПО'], 800), (['ИС «САРИИ»', 'на ПК'], 950)]
     else:
         outs = [(['Годные, бракованные', 'и требующие зачистки корпуса'], 460), (['Запись количества', 'в бумажном журнале'], 565)]
         mechs = [(['Оператор'], 650), (['Конвейер', 'и его ПО'], 800), (['Бумажный', 'журнал'], 950)]
@@ -76,7 +76,7 @@ def detail(state, proposed):
         blocks = [['Подать корпуса', 'на конвейер'], ['Проверить корпуса', 'машинным зрением', 'и найти дефекты'], ['Распределить', 'корпуса'], ['Собрать данные', 'и рассчитать', 'статистику'], ['Построить графики', 'и создать отчёт']]
         links = [['Корпуса'], ['Вердикт', 'и дефекты'], ['Протоколы', 'с дефектами'], ['Сводные', 'данные']]
         controls = ['Правила контроля качества', 'Параметры анализа']
-        mechanisms = ['Оператор и технолог', 'Конвейер и его ПО', 'ИС «Analytics Aggregator»']
+        mechanisms = ['Оператор и технолог', 'Конвейер и его ПО', 'ИС «САРИИ»']
         outputs = [(['Годные, брак и', 'на зачистку'], 3), (['Сводка и графики'], 5), (['Отчёт Excel / PDF'], 5)]
     else:
         blocks = [['Подать корпуса', 'на конвейер'], ['Проверить корпуса', 'машинным зрением', 'и найти дефекты'], ['Распределить', 'корпуса'], ['Отобразить итоги', 'и виды дефектов'], ['Записать количество', 'в журнал']]
@@ -92,7 +92,7 @@ def detail(state, proposed):
                 s += [path(f'M{x+offset} {yy} V{y}', True)]
     # Shared mechanisms enter from below; three separate buses and arrow branches.
     for yy, offset, label in [(884, 50, mechanisms[0]), (925, 95, mechanisms[1]), (966, 145, mechanisms[2])]:
-        label_lines = {'Проводник, скрипты и Excel': ['Проводник, скрипты', 'и Excel'], 'ИС «Analytics Aggregator»': ['ИС «Analytics', 'Aggregator»']}.get(label, [label])
+        label_lines = {'Проводник, скрипты и Excel': ['Проводник, скрипты', 'и Excel'], 'ИС «САРИИ»': ['ИС «САРИИ»']}.get(label, [label])
         s += [path(f'M{xs[0]+offset} {yy} H1355'), text(1370, yy+5-9*(len(label_lines)-1), label_lines, 14, line=18)]
         for i, (x, y) in enumerate(zip(xs, ys)):
             if (offset == 50 and i in (0, 3, 4)) or (offset == 95 and i in (1, 2)) or (offset == 145 and i in ((3, 4) if proposed else (4,))):
